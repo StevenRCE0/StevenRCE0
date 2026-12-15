@@ -2,7 +2,7 @@
 
 I’m Yanbo Wong, I founded [KeepTalking](https://keeptalking.dev), the app's now in public test! I've done [CHI/UX experiments](https://github.com/orgs/CoilsSIGHCI/repositories) and projects at University of the Arts, London. I have great interest in computer graphics and interaction and am learning it hard! I'm a graduate of Tianjin Polytechnic University and a member of its fascinating [I/O Club](https://github.com/io-club). 
 
-Besides, I develop React/Next.js and SwiftUI applications as well as some ML stuff which are really common. 
+Besides, I develop TS frontends and SwiftUI applications as well as ML/AI technical explorations. 
 
 Here are my repositories, most of them are just hobbies, some do work by chance! Don't forget to check out my organisation [CoilsSIGHCI](https://github.com/CoilsSIGHCI) for those experimental projects. 
 
